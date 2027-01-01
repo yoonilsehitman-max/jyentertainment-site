@@ -2225,7 +2225,7 @@
     padding: 24px;
   }
 
-  .block-webtoon-showcase .wt-modal:target {
+  .block-webtoon-showcase .wt-modal.is-open {
     display: flex;
   }
 
@@ -2439,6 +2439,42 @@
     </div>
   </div>
 </section>
+
+<script>
+(function () {
+  var root = document.getElementById('webtoon-showcase');
+  if (!root) return;
+
+  function closeAll() {
+    root.querySelectorAll('.wt-modal.is-open').forEach(function (m) {
+      m.classList.remove('is-open');
+    });
+  }
+
+  root.querySelectorAll('a[href^="#wt-"]').forEach(function (a) {
+    a.addEventListener('click', function (ev) {
+      var modal = document.getElementById(a.getAttribute('href').slice(1));
+      if (!modal) return;
+      ev.preventDefault();
+      ev.stopPropagation();
+      closeAll();
+      modal.classList.add('is-open');
+    });
+  });
+
+  root.addEventListener('click', function (ev) {
+    if (ev.target.closest && ev.target.closest('.wt-modal-backdrop, .wt-modal-close')) {
+      ev.preventDefault();
+      ev.stopPropagation();
+      closeAll();
+    }
+  });
+
+  document.addEventListener('keydown', function (ev) {
+    if (ev.key === 'Escape') closeAll();
+  });
+})();
+</script>
 
     </div><div 
     id="block-ai-video-showcase" 
