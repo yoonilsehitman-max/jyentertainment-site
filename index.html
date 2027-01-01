@@ -2031,7 +2031,7 @@
       </figure>
       <div class="novel-body">
         <span class="novel-eyebrow">JEONGYEON ENTERTAINMENT · PUBLICATION</span>
-        <h2 class="novel-title">📚 날지 못하는 새 <span class="novel-title-sub">— 어느 탈북 여성의 증언</span></h2>
+        <h2 class="novel-title">📚 날지 못하는 새 —<span class="novel-title-sub">어느 탈북 여성의 증언</span></h2>
         <p class="novel-meta">장편소설 · 저자 Thomas Lee · 발행 주식회사 정연엔터테인먼트</p>
         <p class="novel-pub">그로블(Groble)을 통해 발간</p>
         <hr class="novel-rule" />
@@ -2042,9 +2042,408 @@
 </section>
 
     </div><div 
-    id="block-ai-video-showcase" 
+    id="block-webtoon-showcase" 
     data-location="" 
     data-order="13" 
+    data-block-name="webtoon-showcase" 
+    data-visible="1" 
+    data-is-sortable="true" 
+    data-is-repeatable="true"
+    data-is-removable="true"
+    class="block-webtoon-showcase-wrapper"
+    
+    > 
+    <style>
+  /* AI 웹툰 쇼케이스 */
+  .block-webtoon-showcase {
+    background-color: var(--primary-theme-tonal-light);
+  }
+
+  .block-webtoon-showcase .wt-head {
+    max-width: 780px;
+    margin: 0 auto 40px;
+    text-align: center;
+  }
+
+  .block-webtoon-showcase .wt-eyebrow {
+    display: inline-block;
+    margin-bottom: 14px;
+    padding: 5px 14px;
+    border: 1px solid rgba(149, 169, 255, 0.5);
+    border-radius: 999px;
+    color: #95A9FF;
+    font-family: var(--tm-font-title);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.18em;
+    line-height: 1.5;
+  }
+
+  .block-webtoon-showcase .wt-heading {
+    margin: 0 0 14px;
+    color: #FFFFFF;
+    font-family: var(--tm-font-title);
+    font-size: 40px;
+    font-weight: 700;
+    line-height: 1.3;
+    letter-spacing: -0.01em;
+  }
+
+  .block-webtoon-showcase .wt-sub {
+    margin: 0 auto;
+    max-width: 660px;
+    color: rgba(244, 244, 244, 0.82);
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 1.65;
+    word-break: keep-all;
+  }
+
+  .block-webtoon-showcase .wt-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+  }
+
+  .block-webtoon-showcase .wt-card {
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    text-align: left;
+    background: linear-gradient(155deg, rgba(23, 29, 74, 0.92) 0%, rgba(5, 8, 30, 0.94) 100%);
+    border: 1px solid rgba(149, 169, 255, 0.28);
+    border-radius: 18px;
+    box-shadow: 0 18px 44px rgba(0, 0, 0, 0.38);
+    transition: border-color 0.25s ease, transform 0.25s ease, box-shadow 0.25s ease;
+  }
+
+  .block-webtoon-showcase .wt-card:hover {
+    border-color: rgba(53, 230, 205, 0.55);
+    transform: translateY(-3px);
+    box-shadow: 0 22px 52px rgba(0, 0, 0, 0.48);
+  }
+
+  .block-webtoon-showcase .wt-thumb {
+    position: relative;
+    display: block;
+    width: 100%;
+    aspect-ratio: 4 / 5;
+    overflow: hidden;
+    background: #04061a;
+    border-bottom: 1px solid rgba(149, 169, 255, 0.2);
+  }
+
+  .block-webtoon-showcase .wt-thumb img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: 50% 50%;
+    transition: transform 0.35s ease;
+  }
+
+  .block-webtoon-showcase .wt-thumb img.wt-pos-top {
+    object-position: 50% 0%;
+  }
+
+  .block-webtoon-showcase .wt-card:hover .wt-thumb img {
+    transform: scale(1.04);
+  }
+
+  .block-webtoon-showcase .wt-zoom {
+    position: absolute;
+    right: 12px;
+    bottom: 12px;
+    padding: 5px 12px;
+    border-radius: 999px;
+    background: rgba(4, 6, 26, 0.8);
+    border: 1px solid rgba(53, 230, 205, 0.5);
+    color: #35E6CD;
+    font-size: 12px;
+    font-weight: 700;
+    line-height: 1.5;
+    letter-spacing: 0.02em;
+  }
+
+  .block-webtoon-showcase .wt-meta {
+    display: flex;
+    flex: 1 1 auto;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+    padding: 20px 20px 22px;
+  }
+
+  .block-webtoon-showcase .wt-badge {
+    display: inline-flex;
+    align-items: center;
+    padding: 4px 12px;
+    border-radius: 999px;
+    background: linear-gradient(90deg, #95A9FF 0%, #35E6CD 100%);
+    color: #0E1126;
+    font-size: 12px;
+    font-weight: 800;
+    line-height: 1.5;
+    letter-spacing: 0.02em;
+  }
+
+  .block-webtoon-showcase .wt-title {
+    margin: 4px 0 0;
+    color: #FFFFFF;
+    font-family: var(--tm-font-title);
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 1.3;
+    letter-spacing: -0.01em;
+  }
+
+  .block-webtoon-showcase .wt-line {
+    margin: 0;
+    color: #35E6CD;
+    font-size: 13px;
+    font-weight: 600;
+    line-height: 1.5;
+  }
+
+  .block-webtoon-showcase .wt-desc {
+    margin: 2px 0 0;
+    color: rgba(244, 244, 244, 0.82);
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 1.65;
+    word-break: keep-all;
+  }
+
+  /* 미리보기 라이트박스 */
+  .block-webtoon-showcase .wt-modal {
+    display: none;
+    position: fixed;
+    inset: 0;
+    z-index: 9999;
+    align-items: center;
+    justify-content: center;
+    padding: 24px;
+  }
+
+  .block-webtoon-showcase .wt-modal:target {
+    display: flex;
+  }
+
+  .block-webtoon-showcase .wt-modal-backdrop {
+    position: absolute;
+    inset: 0;
+    background: rgba(2, 4, 16, 0.88);
+  }
+
+  .block-webtoon-showcase .wt-modal-panel {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    width: min(860px, 100%);
+    max-height: 92vh;
+    overflow: hidden;
+    background: #0E1126;
+    border: 1px solid rgba(149, 169, 255, 0.35);
+    border-radius: 16px;
+    box-shadow: 0 30px 80px rgba(0, 0, 0, 0.6);
+  }
+
+  .block-webtoon-showcase .wt-modal-bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    padding: 12px 16px 12px 20px;
+    border-bottom: 1px solid rgba(149, 169, 255, 0.2);
+    background: rgba(23, 29, 74, 0.9);
+  }
+
+  .block-webtoon-showcase .wt-modal-title {
+    color: #FFFFFF;
+    font-family: var(--tm-font-title);
+    font-size: 17px;
+    font-weight: 700;
+    line-height: 1.4;
+  }
+
+  .block-webtoon-showcase .wt-modal-close {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex: 0 0 auto;
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    background: rgba(149, 169, 255, 0.14);
+    color: #FFFFFF;
+    font-size: 16px;
+    line-height: 1;
+    text-decoration: none;
+  }
+
+  .block-webtoon-showcase .wt-modal-close:hover {
+    background: rgba(53, 230, 205, 0.25);
+    color: #35E6CD;
+  }
+
+  .block-webtoon-showcase .wt-modal-body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 14px;
+    overflow-y: auto;
+    padding: 18px 18px 22px;
+    background: #070a20;
+  }
+
+  .block-webtoon-showcase .wt-modal-body img {
+    display: block;
+    width: auto;
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+  }
+
+  @media screen and (max-width: 767px) {
+    .block-webtoon-showcase .wt-head {
+      margin-bottom: 28px;
+    }
+
+    .block-webtoon-showcase .wt-heading {
+      font-size: 24px;
+      line-height: 1.35;
+    }
+
+    .block-webtoon-showcase .wt-sub {
+      font-size: 14px;
+      line-height: 1.6;
+    }
+
+    .block-webtoon-showcase .wt-grid {
+      grid-template-columns: 1fr;
+      gap: 20px;
+    }
+
+    .block-webtoon-showcase .wt-title {
+      font-size: 22px;
+    }
+
+    .block-webtoon-showcase .wt-desc {
+      font-size: 14px;
+    }
+
+    .block-webtoon-showcase .wt-modal {
+      padding: 10px;
+    }
+
+    .block-webtoon-showcase .wt-modal-panel {
+      max-height: 94vh;
+    }
+
+    .block-webtoon-showcase .wt-modal-body {
+      padding: 12px 12px 18px;
+    }
+  }
+</style>
+
+<section id="webtoon-showcase" class="block-webtoon-showcase">
+  <div class="container">
+    <div class="wt-head">
+      <span class="wt-eyebrow">AI WEBTOON</span>
+      <h2 class="wt-heading">🎨 AI 웹툰 쇼케이스</h2>
+      <p class="wt-sub">주식회사 정연엔터테인먼트 자체 AI 제작 · 포스타입(Postype) 연재 중</p>
+    </div>
+
+    <div class="wt-grid">
+      <article class="wt-card">
+        <a class="wt-thumb" href="#wt-office" aria-label="웹툰 오피스 사건 미리보기 크게 보기">
+          <img src="assets/images/webtoon/office-case-thumb.jpg" alt="AI 웹툰 오피스 사건 — 함께 식사하는 두 사람의 장면" width="760" height="950" loading="lazy" />
+          <span class="wt-zoom">크게 보기</span>
+        </a>
+        <div class="wt-meta">
+          <span class="wt-badge">AI 제작 · 포스타입 연재 중</span>
+          <h3 class="wt-title">오피스 사건</h3>
+          <p class="wt-line">그날 밤, 비밀은 시작됐다</p>
+          <p class="wt-desc">우연한 첫 만남에서 시작된 두 사람의 비밀스러운 오피스 로맨스.</p>
+        </div>
+      </article>
+
+      <article class="wt-card">
+        <a class="wt-thumb" href="#wt-muyongsil" aria-label="웹툰 무용실 미리보기 크게 보기">
+          <img src="assets/images/webtoon/muyongsil-cover.jpg" alt="AI 웹툰 무용실 표지" width="720" height="900" loading="lazy" />
+          <span class="wt-zoom">크게 보기</span>
+        </a>
+        <div class="wt-meta">
+          <span class="wt-badge">AI 제작 · 포스타입 연재 중</span>
+          <h3 class="wt-title">무용실</h3>
+          <p class="wt-line">학원 미스터리 호러</p>
+          <p class="wt-desc">무용실 거울 너머에 비친 정체불명의 그림자. 밤마다 깊어지는 학원 미스터리 호러.</p>
+        </div>
+      </article>
+
+      <article class="wt-card">
+        <a class="wt-thumb" href="#wt-ssultime" aria-label="웹툰 썰타임 미리보기 크게 보기">
+          <img class="wt-pos-top" src="assets/images/webtoon/ssultime-cover.jpg" alt="AI 웹툰 썰타임 공식 표지" width="768" height="1152" loading="lazy" />
+          <span class="wt-zoom">크게 보기</span>
+        </a>
+        <div class="wt-meta">
+          <span class="wt-badge">AI 제작 · 포스타입 연재 중</span>
+          <h3 class="wt-title">썰타임</h3>
+          <p class="wt-line">학원 · 로맨스 · 스릴러</p>
+          <p class="wt-desc">비 내리는 포장마차에서 시작되는 유혁준과 이미리의 서늘한 학원 로맨스 스릴러.</p>
+        </div>
+      </article>
+    </div>
+  </div>
+
+  <div class="wt-modal" id="wt-office" role="dialog" aria-modal="true" aria-labelledby="wt-office-title">
+    <a class="wt-modal-backdrop" href="#webtoon-showcase" aria-label="미리보기 닫기"></a>
+    <div class="wt-modal-panel">
+      <div class="wt-modal-bar">
+        <strong class="wt-modal-title" id="wt-office-title">오피스 사건 · 미리보기</strong>
+        <a class="wt-modal-close" href="#webtoon-showcase" aria-label="닫기">✕</a>
+      </div>
+      <div class="wt-modal-body">
+        <img src="assets/images/webtoon/office-case-thumb.jpg" alt="오피스 사건 미리보기 1" loading="lazy" />
+        <img src="assets/images/webtoon/office-case-preview.jpg" alt="오피스 사건 미리보기 2" loading="lazy" />
+      </div>
+    </div>
+  </div>
+
+  <div class="wt-modal" id="wt-muyongsil" role="dialog" aria-modal="true" aria-labelledby="wt-muyongsil-title">
+    <a class="wt-modal-backdrop" href="#webtoon-showcase" aria-label="미리보기 닫기"></a>
+    <div class="wt-modal-panel">
+      <div class="wt-modal-bar">
+        <strong class="wt-modal-title" id="wt-muyongsil-title">무용실 · 미리보기</strong>
+        <a class="wt-modal-close" href="#webtoon-showcase" aria-label="닫기">✕</a>
+      </div>
+      <div class="wt-modal-body">
+        <img src="assets/images/webtoon/muyongsil-cover.jpg" alt="무용실 표지" loading="lazy" />
+        <img src="assets/images/webtoon/muyongsil-preview.jpg" alt="무용실 본문 미리보기" loading="lazy" />
+      </div>
+    </div>
+  </div>
+
+  <div class="wt-modal" id="wt-ssultime" role="dialog" aria-modal="true" aria-labelledby="wt-ssultime-title">
+    <a class="wt-modal-backdrop" href="#webtoon-showcase" aria-label="미리보기 닫기"></a>
+    <div class="wt-modal-panel">
+      <div class="wt-modal-bar">
+        <strong class="wt-modal-title" id="wt-ssultime-title">썰타임 · 미리보기</strong>
+        <a class="wt-modal-close" href="#webtoon-showcase" aria-label="닫기">✕</a>
+      </div>
+      <div class="wt-modal-body">
+        <img src="assets/images/webtoon/ssultime-cover.jpg" alt="썰타임 공식 표지" loading="lazy" />
+        <img src="assets/images/webtoon/ssultime-preview.jpg" alt="썰타임 본문 미리보기" loading="lazy" />
+      </div>
+    </div>
+  </div>
+</section>
+
+    </div><div 
+    id="block-ai-video-showcase" 
+    data-location="" 
+    data-order="14" 
     data-block-name="ai-video-showcase" 
     data-visible="1" 
     data-is-sortable="true" 
