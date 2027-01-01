@@ -1855,9 +1855,183 @@
 </section>
 
     </div><div 
-    id="block-ai-video-showcase" 
+    id="block-novel-flightless-bird" 
     data-location="" 
     data-order="12" 
+    data-block-name="novel-showcase" 
+    data-visible="1" 
+    data-is-sortable="true" 
+    data-is-repeatable="true"
+    data-is-removable="true"
+    class="block-novel-showcase-wrapper"
+    
+    > 
+    <style>
+  /* 장편소설 『날지 못하는 새』 소개 */
+  .block-novel-showcase {
+    background-color: var(--primary-theme-tonal-light);
+  }
+
+  .block-novel-showcase .novel-card {
+    display: grid;
+    grid-template-columns: 300px minmax(0, 1fr);
+    align-items: center;
+    gap: 48px;
+    padding: 36px 44px;
+    text-align: left;
+    background: linear-gradient(155deg, rgba(23, 29, 74, 0.92) 0%, rgba(5, 8, 30, 0.94) 100%);
+    border: 1px solid rgba(149, 169, 255, 0.28);
+    border-radius: 20px;
+    box-shadow: 0 18px 44px rgba(0, 0, 0, 0.38);
+  }
+
+  .block-novel-showcase .novel-cover {
+    width: 100%;
+    margin: 0;
+  }
+
+  .block-novel-showcase .novel-cover img {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 1320 / 1964;
+    object-fit: cover;
+    border-radius: 10px;
+    box-shadow: 0 16px 36px rgba(0, 0, 0, 0.55), 0 0 0 1px rgba(149, 169, 255, 0.22);
+  }
+
+  .block-novel-showcase .novel-body {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 14px;
+  }
+
+  .block-novel-showcase .novel-eyebrow {
+    display: inline-block;
+    padding: 5px 14px;
+    border: 1px solid rgba(149, 169, 255, 0.5);
+    border-radius: 999px;
+    color: #95A9FF;
+    font-family: var(--tm-font-title);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.16em;
+    line-height: 1.5;
+  }
+
+  .block-novel-showcase .novel-title {
+    margin: 0;
+    color: #FFFFFF;
+    font-family: var(--tm-font-title);
+    font-size: 34px;
+    font-weight: 700;
+    line-height: 1.35;
+    letter-spacing: -0.01em;
+    word-break: keep-all;
+  }
+
+  .block-novel-showcase .novel-meta {
+    margin: 0;
+    color: #35E6CD;
+    font-size: 15px;
+    font-weight: 600;
+    line-height: 1.6;
+    letter-spacing: 0.01em;
+  }
+
+  .block-novel-showcase .novel-pub {
+    display: inline-flex;
+    align-items: center;
+    margin: 0;
+    padding: 5px 14px;
+    border: 1px solid rgba(53, 230, 205, 0.45);
+    border-radius: 999px;
+    background: rgba(53, 230, 205, 0.08);
+    color: #EBEBEB;
+    font-size: 13px;
+    font-weight: 600;
+    line-height: 1.5;
+    letter-spacing: 0.02em;
+  }
+
+  .block-novel-showcase .novel-rule {
+    width: 56px;
+    height: 2px;
+    border: 0;
+    border-radius: 24px;
+    background: linear-gradient(90deg, #95A9FF 0%, #35E6CD 100%);
+    margin: 4px 0 2px;
+  }
+
+  .block-novel-showcase .novel-desc {
+    margin: 0;
+    color: rgba(244, 244, 244, 0.84);
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 1.8;
+    word-break: keep-all;
+  }
+
+  @media screen and (max-width: 767px) {
+    .block-novel-showcase .novel-card {
+      grid-template-columns: 1fr;
+      gap: 26px;
+      padding: 26px 22px 28px;
+    }
+
+    .block-novel-showcase .novel-cover {
+      max-width: 230px;
+      margin: 0 auto;
+    }
+
+    .block-novel-showcase .novel-body {
+      align-items: center;
+      gap: 12px;
+      text-align: center;
+    }
+
+    .block-novel-showcase .novel-title {
+      font-size: 23px;
+    }
+
+    .block-novel-showcase .novel-meta {
+      font-size: 13px;
+    }
+
+    .block-novel-showcase .novel-pub {
+      font-size: 12px;
+    }
+
+    .block-novel-showcase .novel-desc {
+      font-size: 14px;
+      line-height: 1.75;
+    }
+  }
+</style>
+
+<section id="novel-showcase" class="block-novel-showcase">
+  <div class="container">
+    <article class="novel-card">
+      <figure class="novel-cover">
+        <img src="assets/images/novel-flightless-bird-cover.jpg" alt="장편소설 『날지 못하는 새 — 어느 탈북 여성의 증언』 표지" width="1320" height="1964" loading="lazy" />
+      </figure>
+      <div class="novel-body">
+        <span class="novel-eyebrow">JEONGYEON ENTERTAINMENT · PUBLICATION</span>
+        <h2 class="novel-title">📚 날지 못하는 새 — 어느 탈북 여성의 증언</h2>
+        <p class="novel-meta">장편소설 · 저자 Thomas Lee · 발행 주식회사 정연엔터테인먼트</p>
+        <p class="novel-pub">그로블(Groble)을 통해 발간</p>
+        <hr class="novel-rule" />
+        <p class="novel-desc">탄광 교화소에서 5년을 살아낸 뒤 남쪽에 정착한 탈북 여성 한서진. 지울 수 없는 과거와 다시 마주한 그녀는 국민참여재판의 법정에 섭니다. 삶의 가장 낮은 곳에서도 끝내 꺾이지 않은 한 사람의 목소리를 담은 장편소설입니다.</p>
+      </div>
+    </article>
+  </div>
+</section>
+
+    </div><div 
+    id="block-ai-video-showcase" 
+    data-location="" 
+    data-order="13" 
     data-block-name="ai-video-showcase" 
     data-visible="1" 
     data-is-sortable="true" 
