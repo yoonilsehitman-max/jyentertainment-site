@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8" />
+<title>viewport preview check (temporary)</title>
+<style>
+  body { margin: 0; background: #2b2b2b; font-family: sans-serif; }
+  .wrap { padding: 6px; }
+  iframe { border: 1px solid #666; background: #000; display: block; }
+</style>
+</head>
+<body>
+<div class="wrap"><iframe id="f"></iframe></div>
+<script>
+  var p = new URLSearchParams(location.search);
+  var w = Number(p.get('w') || 390), h = Number(p.get('h') || 844), y = Number(p.get('y') || 0);
+  var f = document.getElementById('f');
+  f.width = w; f.height = h;
+  f.addEventListener('load', function () {
+    setTimeout(function () { try { f.contentWindow.scrollTo(0, y); } catch (e) {} }, 1000);
+  });
+  f.src = '/?v=' + Date.now();
+</script>
+</body>
+</html>
