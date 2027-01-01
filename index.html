@@ -1855,6 +1855,290 @@
 </section>
 
     </div><div 
+    id="block-ai-video-showcase" 
+    data-location="" 
+    data-order="12" 
+    data-block-name="ai-video-showcase" 
+    data-visible="1" 
+    data-is-sortable="true" 
+    data-is-repeatable="true"
+    data-is-removable="true"
+    class="block-ai-video-showcase-wrapper"
+    
+    > 
+    <style>
+  /* AI 영상 기술 쇼케이스 */
+  .block-ai-video-showcase .ai-video-head {
+    max-width: 760px;
+    margin: 0 auto 40px;
+    text-align: center;
+  }
+
+  .block-ai-video-showcase .ai-video-eyebrow {
+    display: inline-block;
+    margin-bottom: 14px;
+    padding: 5px 14px;
+    border: 1px solid rgba(53, 230, 205, 0.45);
+    border-radius: 999px;
+    color: #35E6CD;
+    font-family: var(--tm-font-title);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.18em;
+    line-height: 1.5;
+  }
+
+  .block-ai-video-showcase .ai-video-heading {
+    margin: 0 0 14px;
+    color: #FFFFFF;
+    font-family: var(--tm-font-title);
+    font-size: 40px;
+    font-weight: 700;
+    line-height: 1.3;
+    letter-spacing: -0.01em;
+  }
+
+  .block-ai-video-showcase .ai-video-sub {
+    margin: 0 auto;
+    max-width: 660px;
+    color: rgba(244, 244, 244, 0.82);
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 1.65;
+    word-break: keep-all;
+  }
+
+  .block-ai-video-showcase .ai-video-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 26px;
+  }
+
+  .block-ai-video-showcase .ai-video-card {
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    text-align: left;
+    background: linear-gradient(155deg, rgba(23, 29, 74, 0.92) 0%, rgba(5, 8, 30, 0.94) 100%);
+    border: 1px solid rgba(149, 169, 255, 0.28);
+    border-radius: 18px;
+    box-shadow: 0 18px 44px rgba(0, 0, 0, 0.38);
+    transition: border-color 0.25s ease, transform 0.25s ease, box-shadow 0.25s ease;
+  }
+
+  .block-ai-video-showcase .ai-video-card:hover {
+    border-color: rgba(53, 230, 205, 0.55);
+    transform: translateY(-3px);
+    box-shadow: 0 22px 52px rgba(0, 0, 0, 0.48);
+  }
+
+  .block-ai-video-showcase .ai-video-card--featured {
+    grid-column: 1 / -1;
+  }
+
+  .block-ai-video-showcase .ai-video-frame {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    background: #04061a;
+    border-bottom: 1px solid rgba(149, 169, 255, 0.2);
+  }
+
+  .block-ai-video-showcase .ai-video-frame iframe {
+    position: absolute;
+    inset: 0;
+    display: block;
+    width: 100%;
+    height: 100%;
+    border: 0;
+  }
+
+  .block-ai-video-showcase .ai-video-meta {
+    display: flex;
+    flex: 1 1 auto;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+    padding: 22px 24px 24px;
+  }
+
+  .block-ai-video-showcase .ai-video-badges {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .block-ai-video-showcase .ai-video-badge {
+    display: inline-flex;
+    align-items: center;
+    padding: 4px 12px;
+    border-radius: 999px;
+    background: linear-gradient(90deg, #95A9FF 0%, #35E6CD 100%);
+    color: #0E1126;
+    font-size: 12px;
+    font-weight: 800;
+    line-height: 1.5;
+    letter-spacing: 0.02em;
+  }
+
+  .block-ai-video-showcase .ai-video-info {
+    color: rgba(244, 244, 244, 0.62);
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+  }
+
+  .block-ai-video-showcase .ai-video-title {
+    margin: 0;
+    color: #FFFFFF;
+    font-family: var(--tm-font-title);
+    font-size: 22px;
+    font-weight: 700;
+    line-height: 1.35;
+    letter-spacing: -0.01em;
+  }
+
+  .block-ai-video-showcase .ai-video-card--featured .ai-video-title {
+    font-size: 26px;
+  }
+
+  .block-ai-video-showcase .ai-video-desc {
+    margin: 0;
+    color: rgba(244, 244, 244, 0.82);
+    font-size: 15px;
+    font-weight: 400;
+    line-height: 1.7;
+    word-break: keep-all;
+  }
+
+  .block-ai-video-showcase .ai-video-link {
+    margin-top: auto;
+    padding-top: 4px;
+    color: #35E6CD;
+    font-size: 13px;
+    font-weight: 600;
+    text-decoration: none;
+    border-bottom: 1px solid rgba(53, 230, 205, 0.35);
+    transition: color 0.2s ease, border-color 0.2s ease;
+  }
+
+  .block-ai-video-showcase .ai-video-link:hover {
+    color: #95A9FF;
+    border-bottom-color: rgba(149, 169, 255, 0.6);
+  }
+
+  @media screen and (max-width: 767px) {
+    .block-ai-video-showcase .ai-video-head {
+      margin-bottom: 28px;
+    }
+
+    .block-ai-video-showcase .ai-video-heading {
+      font-size: 24px;
+      line-height: 1.35;
+    }
+
+    .block-ai-video-showcase .ai-video-sub {
+      font-size: 14px;
+      line-height: 1.6;
+    }
+
+    .block-ai-video-showcase .ai-video-grid {
+      grid-template-columns: 1fr;
+      gap: 20px;
+    }
+
+    .block-ai-video-showcase .ai-video-meta {
+      padding: 18px 18px 20px;
+    }
+
+    .block-ai-video-showcase .ai-video-title,
+    .block-ai-video-showcase .ai-video-card--featured .ai-video-title {
+      font-size: 20px;
+    }
+
+    .block-ai-video-showcase .ai-video-desc {
+      font-size: 14px;
+    }
+  }
+</style>
+
+<section id="ai-video-showcase" class="block-ai-video-showcase">
+  <div class="container">
+    <div class="ai-video-head">
+      <span class="ai-video-eyebrow">AI VIDEO TECHNOLOGY</span>
+      <h2 class="ai-video-heading">🎬 AI 영상 기술 쇼케이스</h2>
+      <p class="ai-video-sub">주식회사 정연엔터테인먼트가 자체 AI 영상 파이프라인으로 제작한 고화질 메카닉·액션 영상</p>
+    </div>
+
+    <div class="ai-video-grid">
+      <article class="ai-video-card ai-video-card--featured">
+        <div class="ai-video-frame">
+          <iframe
+            src="https://drive.google.com/file/d/1lLacBxTlGgtJQTzD3gkca7RZnF8Zky-w/preview"
+            title="겟타로보G — 정연 버전 (AI 리마스터)"
+            allow="autoplay; fullscreen"
+            allowfullscreen
+            loading="lazy"
+          ></iframe>
+        </div>
+        <div class="ai-video-meta">
+          <div class="ai-video-badges">
+            <span class="ai-video-badge">AI 리마스터</span>
+            <span class="ai-video-info">2분 10초 · 1280×720 · 30fps</span>
+          </div>
+          <h3 class="ai-video-title">겟타로보G — 정연 버전</h3>
+          <p class="ai-video-desc">70년대 명작 『겟타로보G』 오프닝을 AI 영상 기술로 새롭게 그려냈습니다. 드래곤·라이거·포세이돈 3기 메카의 변신과 필살기, 세 파일럿의 활약을 풀 버전으로 담았습니다.</p>
+          <a class="ai-video-link" href="https://drive.google.com/file/d/1lLacBxTlGgtJQTzD3gkca7RZnF8Zky-w/view" target="_blank" rel="noopener noreferrer">원본 영상 크게 보기 ↗</a>
+        </div>
+      </article>
+
+      <article class="ai-video-card">
+        <div class="ai-video-frame">
+          <iframe
+            src="https://drive.google.com/file/d/1MCoTB82jNwfVVjGWCAP8lNuRv7i6pk1t/preview"
+            title="겟타로보G — 포세이돈 (AI 액션 시퀀스)"
+            allow="autoplay; fullscreen"
+            allowfullscreen
+            loading="lazy"
+          ></iframe>
+        </div>
+        <div class="ai-video-meta">
+          <div class="ai-video-badges">
+            <span class="ai-video-badge">AI 액션 시퀀스</span>
+            <span class="ai-video-info">0분 42초 · 1920×1080 Full HD · 24fps</span>
+          </div>
+          <h3 class="ai-video-title">겟타로보G — 포세이돈</h3>
+          <p class="ai-video-desc">바다에서 깨어난 거대 괴수에 맞선 포세이돈의 수중 결전. 거대한 촉수와 파도, 강렬한 폭발이 몰아치는 Full HD 액션 시퀀스입니다.</p>
+          <a class="ai-video-link" href="https://drive.google.com/file/d/1MCoTB82jNwfVVjGWCAP8lNuRv7i6pk1t/view" target="_blank" rel="noopener noreferrer">원본 영상 크게 보기 ↗</a>
+        </div>
+      </article>
+
+      <article class="ai-video-card">
+        <div class="ai-video-frame">
+          <iframe
+            src="https://drive.google.com/file/d/1_3H7s0LDT2db6Yf7lbYENsxPQDRPnDsu/preview"
+            title="볼테스 V — 5호기 출격 (AI 주제가 영상)"
+            allow="autoplay; fullscreen"
+            allowfullscreen
+            loading="lazy"
+          ></iframe>
+        </div>
+        <div class="ai-video-meta">
+          <div class="ai-video-badges">
+            <span class="ai-video-badge">AI 주제가 영상</span>
+            <span class="ai-video-info">1분 18초 · 1280×720 · 24fps</span>
+          </div>
+          <h3 class="ai-video-title">볼테스 V — 5호기 출격</h3>
+          <p class="ai-video-desc">주제가와 함께 다시 그린 볼테스 V. 불꽃 속 이륙부터 5호기의 편대 비행과 공중전까지, 속도감 넘치는 장면을 AI 영상으로 담았습니다.</p>
+          <a class="ai-video-link" href="https://drive.google.com/file/d/1_3H7s0LDT2db6Yf7lbYENsxPQDRPnDsu/view" target="_blank" rel="noopener noreferrer">원본 영상 크게 보기 ↗</a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+    </div><div 
     id="block-6a47a7c3-33ad-4f5c-bb9e-32b3fd4f2e08" 
     data-location="" 
     data-order="14" 
